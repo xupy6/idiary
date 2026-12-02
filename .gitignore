@@ -1,0 +1,18 @@
+# Build artifacts and local previews
+android/build/
+dist/
+.shots/
+idiary-standalone.html
+idiary-preview.png
+idiary-pwa.zip
+*.apk
+*.aab
+*.zip
+*.jks
+*.keystore
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+node_modules/
